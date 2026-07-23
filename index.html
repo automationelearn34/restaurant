@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mwananchi Hotel | Kericho</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Mwananchi</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#dining">Dining</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Mwananchi Hotel</h1>
+            <p>Experience Kenyan hospitality at its finest in the heart of Kericho</p>
+            <a href="#rooms" class="btn">Book Your Stay</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Mwananchi</h2>
+        <p>Mwananchi Hotel offers luxurious accommodation, exquisite dining and warm Kenyan hospitality. Located in Kericho, we blend modern comfort with rich cultural heritage.</p>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <h2>Our Rooms</h2>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <h3>Standard Room</h3>
+                <p class="price">KSh 5,000 <span>per night</span></p>
+                <ul>
+                    <li>Free WiFi</li>
+                    <li>King Bed</li>
+                    <li>City View</li>
+                </ul>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="room-card">
+                <h3>Deluxe Room</h3>
+                <p class="price">KSh 8,500 <span>per night</span></p>
+                <ul>
+                    <li>Free WiFi</li>
+                    <li>Balcony</li>
+                    <li>Jacuzzi</li>
+                </ul>
+                <button class="book-btn">Book Now</button>
+            </div>
+            <div class="room-card">
+                <h3>Executive Suite</h3>
+                <p class="price">KSh 15,000 <span>per night</span></p>
+                <ul>
+                    <li>Free WiFi</li>
+                    <li>Living Area</li>
+                    <li>24/7 Butler</li>
+                </ul>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Dining Section -->
+    <section id="dining" class="dining">
+        <h2>Restaurant Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Ugali & Nyama Choma</h3>
+                <p class="price">KSh 850</p>
+                <button class="add-to-cart" data-name="Ugali & Nyama Choma" data-price="850">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <h3>Grilled Tilapia</h3>
+                <p class="price">KSh 1,200</p>
+                <button class="add-to-cart" data-name="Grilled Tilapia" data-price="1200">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <h3>Chicken Biryani</h3>
+                <p class="price">KSh 950</p>
+                <button class="add-to-cart" data-name="Chicken Biryani" data-price="950">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <h3>Glass of Mursik</h3>
+                <p class="price">KSh 150</p>
+                <button class="add-to-cart" data-name="Mursik" data-price="650">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <h3>Fresh Fruit Juice</h3>
+                <p class="price">KSh 250</p>
+                <button class="add-to-cart" data-name="Fresh Fruit Juice" data-price="250">Add to Cart</button>
+            </div>
+            <div class="menu-item">
+                <h3>Swahili Coffee</h3>
+                <p class="price">KSh 180</p>
+                <button class="add-to-cart" data-name="Swahili Coffee" data-price="180">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ratings & Testimonials -->
+    <section class="ratings">
+        <h2>Guest Ratings</h2>
+        <div class="rating-overview">
+            <div class="stars">★★★★☆</div>
+            <p><strong>4.6 / 5</strong> from 248 reviews</p>
+        </div>
+        <div class="testimonials">
+            <div class="testimonial">
+                <p>"Best hotel experience in Nairobi! The food was amazing and staff very friendly."</p>
+                <strong>- Jane W., Kenya</strong>
+            </div>
+            <div class="testimonial">
+                <p>"Clean rooms and excellent security. Highly recommended!"</p>
+                <strong>- Michael O., Uganda</strong>
+            </div>
+        </div>
+    </section>
+        <!-- Rate Us Section -->
+    <section id="rate" class="rate-section">
+        <h2>Rate Our Hotel</h2>
+        <div class="rating-container">
+            <p>How was your stay at Mwananchi?</p>
+            
+            <div class="stars" id="rating-stars">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+            
+            <p id="selected-rating">Click stars to rate (1 - 5)</p>
+            
+            
+            <button id="submit-rating" class="btn">Submit Rating</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><i class="fas fa-phone"></i> +254 725 867 268</p>
+            <p><i class="fas fa-envelope"></i> info@mwananchihotel.co.ke</p>
+            <p><i class="fas fa-map-marker-alt"></i> Kericho, Kenya</p>
+        </div>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mwananchi Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
